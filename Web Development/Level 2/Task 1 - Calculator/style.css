@@ -1,0 +1,128 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #eff6ff, #bfdbfe);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 360px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(30, 64, 175, 0.15);
+}
+
+h1 {
+    text-align: center;
+    color: #1e3a8a;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.display {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 12px;
+    min-height: 90px;
+    padding: 15px;
+    margin-bottom: 20px;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+#previous-operand {
+    color: #64748b;
+    font-size: 16px;
+    min-height: 20px;
+}
+
+#current-operand {
+    color: #1e3a8a;
+    font-size: 32px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    border: none;
+    border-radius: 10px;
+    height: 60px;
+    font-size: 20px;
+    font-weight: bold;
+    background: #eff6ff;
+    color: #1e40af;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #dbeafe;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+.operator {
+    background: #2563eb;
+    color: white;
+}
+
+.operator:hover {
+    background: #1d4ed8;
+}
+
+.clear {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.clear:hover {
+    background: #fecaca;
+}
+
+.equals {
+    background: #1e3a8a;
+    color: white;
+    grid-column: span 2;
+}
+
+.equals:hover {
+    background: #1e40af;
+}
+
+.span-two {
+    grid-column: span 2;
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        padding: 18px;
+    }
+
+    button {
+        height: 55px;
+    }
+}
