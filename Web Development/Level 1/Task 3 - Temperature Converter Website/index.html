@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Temperature Converter</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="icon">🌡️</div>
+
+            <h1>Temperature Converter</h1>
+
+            <p>
+                Convert temperatures between Celsius,
+                Fahrenheit and Kelvin.
+            </p>
+        </header>
+
+
+        <!-- Converter Card -->
+        <section class="converter-card">
+
+            <div class="input-group">
+
+                <label for="temperature">
+                    Enter Temperature
+                </label>
+
+                <input
+                    type="text"
+                    id="temperature"
+                    inputmode="decimal"
+                    placeholder="e.g. 25"
+                    autocomplete="off"
+                >
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label for="unit">
+                    Select Input Unit
+                </label>
+
+                <select id="unit">
+
+                    <option value="celsius">Celsius (°C)</option>
+
+                    <option value="fahrenheit">Fahrenheit (°F)</option>
+
+                    <option value="kelvin">Kelvin (K)</option>
+
+                </select>
+
+            </div>
+
+
+            <button id="convertBtn" type="button">
+                Convert Temperature
+            </button>
+
+
+            <!-- Error Message -->
+            <p id="errorMessage" class="error-message"
+               role="alert"></p>
+
+
+            <!-- Results -->
+            <div class="results">
+
+                <h2>Conversion Results</h2>
+
+                <div class="result-grid">
+
+                    <div class="result-card">
+                        <div class="result-icon">❄️</div>
+                        <h3>Celsius</h3>
+                        <p id="celsiusResult">-- °C</p>
+                    </div>
+
+
+                    <div class="result-card">
+                        <div class="result-icon">🌤️</div>
+                        <h3>Fahrenheit</h3>
+                        <p id="fahrenheitResult">-- °F</p>
+                    </div>
+
+
+                    <div class="result-card">
+                        <div class="result-icon">🔥</div>
+                        <h3>Kelvin</h3>
+                        <p id="kelvinResult">-- K</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+
+            <p>Created with ❤️ by Bushra Rubab</p>
+
+            <p>
+                Oasis Infobyte Internship |
+                Web Development Level 1 - Task 3
+            </p>
+
+        </footer>
+
+    </main>
+
+</body>
+
+</html>
